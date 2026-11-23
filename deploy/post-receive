@@ -1,0 +1,13 @@
+#!/bin/sh
+# 这是服务器上裸仓库的 post-receive 钩子。
+# 作用：每次本地 git push 之后，自动把最新代码 checkout 到网站目录。
+#
+# 安装方式：
+#   scp deploy/post-receive ubuntu@你的公网IP:/tmp/
+#   ssh ubuntu@你的公网IP
+#   install -m 755 /tmp/post-receive ~/repo/mysite.git/hooks/post-receive
+
+set -e
+
+# GIT_WORK_TREE 指定"把文件放到哪里"，必须和 Nginx 配置里的 root 一致
+GIT_WORK_TREE=/var/www/mysite git checkout -f main

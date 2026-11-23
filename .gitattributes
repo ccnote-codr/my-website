@@ -1,0 +1,7 @@
+# 统一换行符：仓库里存 LF，避免 Windows 检出后脚本带上 \r
+* text=auto
+
+# 这些文件会被传到 Linux 服务器上使用，必须是 LF
+*.sh text eol=lf
+*.conf text eol=lf
+deploy/post-receive text eol=lf
