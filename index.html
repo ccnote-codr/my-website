@@ -22,8 +22,8 @@
       <a class="nav-name" href="#top">向彦玲</a>
       <div class="nav-links">
         <a href="#about">关于</a>
-        <a href="#skills">在学</a>
         <a href="#projects">项目</a>
+        <a href="#skills">在学</a>
         <a href="#courses">课程</a>
         <a href="#timeline">轨迹</a>
         <a href="#reading">书单</a>
@@ -122,11 +122,88 @@
       </div>
     </section>
 
-    <!-- ==================== 02 技能 ==================== -->
-    <section id="skills" class="section band">
+    <!-- ==================== 02 项目 ==================== -->
+    <section id="projects" class="section band">
       <div class="wrap">
         <div class="section-head">
-          <p class="kicker">02 / 技能</p>
+          <p class="kicker">02 / 项目</p>
+          <h2>做过的项目</h2>
+          <p class="lead">课程作业、网页作品和一些实验，按时间从新到旧排。</p>
+        </div>
+
+        <div class="projects">
+          <article class="project project-featured">
+            <div class="browser" aria-hidden="true">
+              <span class="browser-dots"><i></i><i></i><i></i></span>
+              <span class="browser-url">http://【你的公网 IP】/</span>
+            </div>
+            <div class="featured-body">
+              <div class="featured-main">
+                <p class="index">课程项目 · 本站</p>
+                <h3>个人主页</h3>
+                <p>
+                  用原生 HTML 和 CSS 手写，没有框架、没有构建步骤。买好服务器后，
+                  用 SSH 登录、装 Nginx、把文件放到 <code>/var/www/mysite</code>，
+                  再用一个 <code>server</code> 配置块指向这个目录，网站就能通过公网 IP 访问。
+                </p>
+                <p class="meta">HTML · CSS · Nginx · 腾讯云 · Ubuntu 22.04</p>
+              </div>
+              <aside class="featured-side">
+                <p class="side-label">想搞清楚的事</p>
+                <p class="side-text">
+                  不是"会写网页"，而是想搞清楚浏览器、端口、Nginx、文件路径这四件事之间的关系。
+                  以后看到一个网址打不开，能大概知道从哪一层开始查。
+                </p>
+              </aside>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-head">
+              <h3>归雁 · 银杏 30 年</h3>
+              <span class="badge">网页作品</span>
+            </div>
+            <p>
+              以"归雁"和"银杏 30 年"为主题的网页作品，从内容到页面排版都自己整理，
+              发布在 WorkBuddy 上，可以直接在浏览器里打开。
+            </p>
+            <p class="meta">主题网页 · 视觉叙事 · WorkBuddy</p>
+            <a class="project-link" href="https://workbuddy.link/p/1fyZtZOGuCm7LKiEyVlwsj?source=2" target="_blank" rel="noopener">打开作品 <span aria-hidden="true">↗</span></a>
+          </article>
+
+          <article class="project">
+            <div class="project-head">
+              <h3>带猫回家</h3>
+              <span class="badge">网页作品</span>
+            </div>
+            <p>
+              一个围绕"带猫回家"展开的网页作品，同样发布在 WorkBuddy 上，
+              点开链接能看到完整的页面效果。
+            </p>
+            <p class="meta">主题网页 · 页面设计 · WorkBuddy</p>
+            <a class="project-link" href="https://workbuddy.link/p/f6J4aZuPgEUEk57OHWhPO7?source=2" target="_blank" rel="noopener">打开作品 <span aria-hidden="true">↗</span></a>
+          </article>
+
+          <article class="project">
+            <div class="project-head">
+              <h3>VR 体验室</h3>
+              <span class="badge">VR 项目</span>
+            </div>
+            <p>
+              一次完整的 VR 体验室项目，围绕虚拟场景和沉浸式体验展开，
+              从场景布置到体验流程都做了设计和尝试。
+            </p>
+            <p class="meta">VR · 场景设计 · 沉浸式体验</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 03 技能 ==================== -->
+    <section id="skills" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">03 / 技能</p>
           <h2>我在学什么</h2>
           <p class="lead">按实际情况写，不夸大：会的、在学的、想学的分开列。</p>
         </div>
@@ -170,81 +247,6 @@
               <li>JavaScript</li>
               <li>数据库基础</li>
             </ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== 03 项目 ==================== -->
-    <section id="projects" class="section">
-      <div class="wrap">
-        <div class="section-head">
-          <p class="kicker">03 / 项目</p>
-          <h2>做过的项目</h2>
-          <p class="lead">都很小，但每一行都是自己写的。按时间从新到旧排。</p>
-        </div>
-
-        <div class="projects">
-          <article class="project project-featured">
-            <div class="browser" aria-hidden="true">
-              <span class="browser-dots"><i></i><i></i><i></i></span>
-              <span class="browser-url">http://【你的公网 IP】/</span>
-            </div>
-            <div class="featured-body">
-              <div class="featured-main">
-                <p class="index">课程项目</p>
-                <h3>个人主页（本站）</h3>
-                <p>
-                  用原生 HTML + CSS 手写，没有框架、没有构建步骤。买好服务器后，
-                  用 SSH 登录、装 Nginx、把文件放到 <code>/var/www/mysite</code>，
-                  再用一个 <code>server</code> 配置块指向这个目录，网站就能通过公网 IP 访问了。
-                </p>
-                <p class="meta">HTML · CSS · Nginx · 腾讯云 · Ubuntu 22.04</p>
-              </div>
-              <aside class="featured-side">
-                <p class="side-label">想搞清楚的事</p>
-                <p class="side-text">
-                  不是"会写网页"，而是想搞清楚浏览器、端口、Nginx、文件路径这四件事之间的关系。
-                  以后看到一个网址打不开，能大概知道该从哪一层开始查。
-                </p>
-              </aside>
-            </div>
-          </article>
-
-          <article class="project">
-            <div class="project-head">
-              <h3>学生成绩管理系统</h3>
-              <span class="badge">课程作业</span>
-            </div>
-            <p>
-              C 语言写的命令行程序。用单链表存储学生信息，支持录入、删除、修改、按学号查找、
-              按总分排序，数据在退出时写入本地文件，下次启动自动读回。
-            </p>
-            <p class="meta">C 语言 · 链表 · 文件读写</p>
-          </article>
-
-          <article class="project">
-            <div class="project-head">
-              <h3>命令行待办工具</h3>
-              <span class="badge badge-wip">在写</span>
-            </div>
-            <p>
-              在终端里添加、完成、列出待办事项，数据存成纯文本，方便用 git 同步。
-              目前只有最基础的功能，下一步想加优先级和截止日期。
-            </p>
-            <p class="meta">C 语言 · 文件读写 · 命令行参数</p>
-          </article>
-
-          <article class="project">
-            <div class="project-head">
-              <h3>课程笔记仓库</h3>
-              <span class="badge">持续更新</span>
-            </div>
-            <p>
-              用 Markdown 整理每门课的重点、例题和踩坑记录，按课程分目录，用 git 管理版本。
-              复习的时候直接看仓库，比翻课本快。
-            </p>
-            <p class="meta">Markdown · Git</p>
           </article>
         </div>
       </div>
