@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>【向彦玲】 | 计算机科学与技术 · 2026 级</title>
+  <meta name="description" content="【向彦玲】的个人主页：计算机专业大一学生，记录正在学的东西、做过的小项目和一些学习随笔。">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%92%BB%3C/text%3E%3C/svg%3E">
+</head>
+<body id="top">
+  <!--
+    说明：
+    1. 需要你改的内容都用 【】 标出，搜索 "【" 逐个替换即可。
+    2. 课程、时间线、书单是按"计算机大一学生"的常见情况写的样例，请按自己学校改。
+    3. 不依赖任何框架、图片、外部字体，断网也能正常显示。
+    4. 版式说明：白底与浅灰底交替分区；首屏左右分栏；时间线在中轴左右交替。
+  -->
+
+  <nav class="nav">
+    <div class="wrap nav-inner">
+      <a class="nav-name" href="#top">【向彦玲】</a>
+      <div class="nav-links">
+        <a href="#about">关于</a>
+        <a href="#skills">在学</a>
+        <a href="#projects">项目</a>
+        <a href="#courses">课程</a>
+        <a href="#timeline">轨迹</a>
+        <a href="#reading">书单</a>
+        <a href="#notes">随笔</a>
+        <a href="#contact">联系</a>
+      </div>
+      <a class="nav-mail" href="mailto:zhangsan@example.com">写邮件</a>
+    </div>
+  </nav>
+
+  <!-- ==================== 首屏 ==================== -->
+  <header class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-text">
+        <p class="eyebrow">你好，我是</p>
+        <h1>【向彦玲】</h1>
+        <p class="tagline">【计算机科学与技术 · 2026 级 · 四川传媒学院】</p>
+        <p class="intro">
+          【我是向彦玲，四川传媒学院计算机专业的大一新生。这一年在学 C 语言、数据结构和网页基础，
+          习惯把课上听到的概念做成能跑起来的小东西。这个站点是我第一次把网页真正放到互联网上：
+          从写第一行 HTML，到在 Linux 服务器上配置 Nginx，全程手动完成。】
+        </p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#projects">看看我的项目</a>
+          <a class="btn" href="#notes">读几篇随笔</a>
+        </div>
+        <p class="now">
+          <span class="dot" aria-hidden="true"></span>
+          现在：在读《C Primer Plus》第 10 章，同时在补数据结构
+        </p>
+      </div>
+
+      <aside class="hero-card">
+        <div class="avatar" aria-hidden="true">张</div>
+        <p class="hero-name">【向彦玲】</p>
+        <p class="hero-role">【计算机科学与技术 · 2026 级】</p>
+        <dl class="hero-stats">
+          <div>
+            <dt>项目</dt>
+            <dd>4</dd>
+          </div>
+          <div>
+            <dt>在修课程</dt>
+            <dd>6</dd>
+          </div>
+          <div>
+            <dt>云服务器</dt>
+            <dd>1</dd>
+          </div>
+        </dl>
+        <p class="hero-note">本站部署于腾讯云轻量应用服务器 · Nginx</p>
+      </aside>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== 01 关于 ==================== -->
+    <section id="about" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">01 / 关于</p>
+          <h2>关于我</h2>
+          <p class="lead">一个还在打基础的大一学生。比起"学会多少语法"，我现在更在意"能不能把一个东西从头做出来"。</p>
+        </div>
+
+        <div class="split">
+          <div class="prose">
+            <p>
+              【高中时第一次接触编程，用 Python 写过一个猜数字的小游戏，那时候连"变量"是什么都想了很久。
+              进入大学后开始系统地学 C 语言，第一次被指针和内存地址折磨，也第一次觉得"程序真的在操作内存"
+              这件事很有意思。】
+            </p>
+            <p>
+              【我的学习方式是先动手、再回头补原理：先把东西跑起来，遇到不懂的地方再去查书、查文档。
+              所以我的项目大多数很小，但都是自己一行行敲出来的，出了问题也知道该从哪里查。
+              这个网站就是典型例子——代码不多，但买服务器、连 SSH、配 Nginx 这些事，做过一遍就忘不掉了。】
+            </p>
+            <p>
+              【接下来的目标很朴素：把 C 语言和数据结构学扎实，把 Linux 常用命令用熟，
+              大二尝试参加一次算法比赛，或者做一个真正有人用的小工具。】
+            </p>
+          </div>
+
+          <aside class="panel">
+            <h3 class="panel-title">基本信息</h3>
+            <dl class="facts">
+              <div><dt>学校</dt><dd>【四川传媒学院】</dd></div>
+              <div><dt>专业</dt><dd>【计算机科学与技术】</dd></div>
+              <div><dt>年级</dt><dd>【2026 级 · 大一】</dd></div>
+              <div><dt>城市</dt><dd>【广元市】</dd></div>
+              <div><dt>邮箱</dt><dd><a href="mailto:zhangsan@example.com">zhangsan@example.com</a></dd></div>
+              <div><dt>状态</dt><dd>【在学 C 语言和 Web 基础】</dd></div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 02 技能 ==================== -->
+    <section id="skills" class="section band">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">02 / 技能</p>
+          <h2>我在学什么</h2>
+          <p class="lead">按"能写到什么程度"来分，不夸大。</p>
+        </div>
+
+        <div class="grid-2">
+          <article class="skill-card">
+            <p class="index">01</p>
+            <h3>编程语言</h3>
+            <ul class="tags">
+              <li>C（能写课程作业级程序）</li>
+              <li>Python（写过脚本，语法熟悉）</li>
+              <li>JavaScript（刚起步，能看懂简单代码）</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <p class="index">02</p>
+            <h3>网页</h3>
+            <ul class="tags">
+              <li>HTML 语义化标签</li>
+              <li>CSS Flexbox / Grid</li>
+              <li>响应式布局（媒体查询）</li>
+              <li>浏览器开发者工具</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <p class="index">03</p>
+            <h3>工具与环境</h3>
+            <ul class="tags">
+              <li>Git（add / commit / branch / push）</li>
+              <li>Linux 常用命令</li>
+              <li>SSH 与 scp</li>
+              <li>VS Code</li>
+              <li>Markdown</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <p class="index">04</p>
+            <h3>正在补</h3>
+            <ul class="tags">
+              <li>数据结构（线性表 / 栈 / 队列）</li>
+              <li>计算机组成原理</li>
+              <li>离散数学</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 03 项目 ==================== -->
+    <section id="projects" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">03 / 项目</p>
+          <h2>做过的项目</h2>
+          <p class="lead">都很小，但每一行都是自己写的。按时间从新到旧排。</p>
+        </div>
+
+        <div class="projects">
+          <article class="project project-featured">
+            <div class="browser" aria-hidden="true">
+              <span class="browser-dots"><i></i><i></i><i></i></span>
+              <span class="browser-url">http://【ccnote-codr.github.io】/</span>
+            </div>
+            <div class="featured-body">
+              <div class="featured-main">
+                <p class="index">正在线上运行</p>
+                <h3>个人主页（本站）</h3>
+                <p>
+                  用原生 HTML + CSS 手写，没有框架、没有构建步骤。买好服务器后，
+                  用 SSH 登录、装 Nginx、把文件放到 <code>/var/www/mysite</code>，
+                  再用一个 <code>server</code> 配置块指向这个目录，网站就能通过公网 IP 访问了。
+                </p>
+                <p class="meta">HTML · CSS · Nginx · 腾讯云 · Ubuntu 22.04</p>
+              </div>
+              <aside class="featured-side">
+                <p class="side-label">最大的收获</p>
+                <p class="side-text">
+                  不是"会写网页"，而是搞清楚了浏览器、端口、Nginx、文件路径这四件事之间的关系。
+                  现在看到一个网址打不开，我大概知道该从哪一层开始查。
+                </p>
+              </aside>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-head">
+              <h3>学生成绩管理系统</h3>
+              <span class="badge">课程作业</span>
+            </div>
+            <p>
+              C 语言写的命令行程序。用单链表存储学生信息，支持录入、删除、修改、按学号查找、
+              按总分排序，数据在退出时写入本地文件，下次启动自动读回。
+            </p>
+            <p class="meta">C 语言 · 链表 · 文件读写</p>
+          </article>
+
+          <article class="project">
+            <div class="project-head">
+              <h3>命令行待办工具</h3>
+              <span class="badge badge-wip">在写</span>
+            </div>
+            <p>
+              在终端里添加、完成、列出待办事项，数据存成纯文本，方便用 git 同步。
+              目前只有最基础的功能，下一步想加优先级和截止日期。
+            </p>
+            <p class="meta">C 语言 · 文件读写 · 命令行参数</p>
+          </article>
+
+          <article class="project">
+            <div class="project-head">
+              <h3>课程笔记仓库</h3>
+              <span class="badge">持续更新</span>
+            </div>
+            <p>
+              用 Markdown 整理每门课的重点、例题和踩坑记录，按课程分目录，用 git 管理版本。
+              复习的时候直接看仓库，比翻课本快。
+            </p>
+            <p class="meta">Markdown · Git</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 04 课程 ==================== -->
+    <section id="courses" class="section band">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">04 / 课程</p>
+          <h2>这学期在上的课</h2>
+          <p class="lead">课程名和课时请按你学校的培养方案改，这里只是样例。</p>
+        </div>
+
+        <div class="panel">
+          <ul class="courses">
+            <li>
+              <div>
+                <p class="course-name">高等数学</p>
+                <p class="course-note">跟进度写作业，重点补极限和导数</p>
+              </div>
+              <span class="credit">6 学时</span>
+            </li>
+            <li>
+              <div>
+                <p class="course-name">线性代数</p>
+                <p class="course-note">矩阵运算刚入门，还在适应抽象定义</p>
+              </div>
+              <span class="credit">4 学时</span>
+            </li>
+            <li>
+              <div>
+                <p class="course-name">C 语言程序设计</p>
+                <p class="course-note">课后题全做，指针和结构体是重点，每周还有上机</p>
+              </div>
+              <span class="credit">4 学时</span>
+            </li>
+            <li>
+              <div>
+                <p class="course-name">计算机科学导论</p>
+                <p class="course-note">了解专业全貌，顺便记一些名词</p>
+              </div>
+              <span class="credit">2 学时</span>
+            </li>
+            <li>
+              <div>
+                <p class="course-name">大学英语</p>
+                <p class="course-note">背单词，试着读英文技术文档</p>
+              </div>
+              <span class="credit">4 学时</span>
+            </li>
+            <li>
+              <div>
+                <p class="course-name">体育</p>
+                <p class="course-note">选的是羽毛球，一周唯一不想请假的一门</p>
+              </div>
+              <span class="credit">2 学时</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 05 轨迹 ==================== -->
+    <section id="timeline" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">05 / 轨迹</p>
+          <h2>学习轨迹</h2>
+          <p class="lead">只记真正发生的事，不写计划。</p>
+        </div>
+
+        <ol class="timeline">
+          <li>
+            <div class="t-item">
+              <p class="t-date">2026.09</p>
+              <p class="t-text">入学。第一次在虚拟机里装 Ubuntu，被"没有图形界面"吓了一跳，后来发现命令行更快。</p>
+            </div>
+          </li>
+          <li>
+            <div class="t-item">
+              <p class="t-date">2026.09</p>
+              <p class="t-text">写下第一个 HTML 文件，只会用 <code>&lt;h1&gt;</code> 和 <code>&lt;p&gt;</code>，样式全靠浏览器默认。</p>
+            </div>
+          </li>
+          <li>
+            <div class="t-item">
+              <p class="t-date">2026.10</p>
+              <p class="t-text">学会 git 的 add / commit，把课程作业都放进了仓库。第一次体会到"改坏了还能退回去"的安全感。</p>
+            </div>
+          </li>
+          <li>
+            <div class="t-item">
+              <p class="t-date">2026.10</p>
+              <p class="t-text">照着教程写完了这个页面的第一版，本地能看，但不知道怎么放到网上。</p>
+            </div>
+          </li>
+          <li>
+            <div class="t-item">
+              <p class="t-date">2026.11</p>
+              <p class="t-text">买了轻量应用服务器，配好 Nginx，站点通过公网 IP 上线。第一次从外网打开自己的页面。</p>
+            </div>
+          </li>
+          <li>
+            <div class="t-item">
+              <p class="t-date">下一步</p>
+              <p class="t-text">把数据结构学完，给待办工具加上优先级；如果顺利，寒假试试校赛的入门题。</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ==================== 06 书单 ==================== -->
+    <section id="reading" class="section band">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">06 / 书单</p>
+          <h2>书与资源</h2>
+          <p class="lead">在读的、翻过的、以及暂时放弃的，都列出来。</p>
+        </div>
+
+        <div class="books">
+          <article class="book-card">
+            <h3>《C Primer Plus》</h3>
+            <p>在读，第 10 章（数组与指针）。课后题基本全做，卡住就回头重读前一章。</p>
+          </article>
+          <article class="book-card">
+            <h3>《计算机网络：自顶向下方法》</h3>
+            <p>翻过前两章。配好 Nginx 之后再回头看 HTTP，比第一次看时明白多了。</p>
+          </article>
+          <article class="book-card">
+            <h3>《深入理解计算机系统》</h3>
+            <p>翻了三页就放弃了。等学完组成原理再回来。</p>
+          </article>
+          <article class="book-card">
+            <h3>MDN Web 文档</h3>
+            <p>写 CSS 时的第一查询处，比搜博客靠谱。</p>
+          </article>
+          <article class="book-card">
+            <h3>腾讯云文档</h3>
+            <p>买服务器、配防火墙、查备案规则都靠它。官方文档比教程准确。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 07 随笔 ==================== -->
+    <section id="notes" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">07 / 随笔</p>
+          <h2>最近在想的事</h2>
+          <p class="lead">不定期记录一些学习中的想法，不长。</p>
+        </div>
+
+        <div class="notes">
+          <article class="note-item">
+            <p class="note-date">2026-11-09</p>
+            <div class="note-body">
+              <h3>第一次把网页放到公网</h3>
+              <p>
+                以前觉得"上线"是个很玄的词，好像要很多服务器、很多配置。真正做过一遍才发现，
+                最核心的只有一句话：让一个程序在 80 端口上，把某个目录里的文件返回给浏览器。
+                剩下的都是围绕这句话的细节——防火墙、目录权限、配置文件放哪。
+              </p>
+              <p>
+                也第一次意识到"本地能打开"和"别人能打开"之间隔着多少东西：IP、端口、防火墙、
+                服务有没有启动、路径对不对。排错的时候按顺序一条条排除，比乱改配置快得多。
+              </p>
+            </div>
+          </article>
+
+          <article class="note-item">
+            <p class="note-date">2026-10-28</p>
+            <div class="note-body">
+              <h3>指针到底难在哪</h3>
+              <p>
+                我一开始以为难在语法，后来发现难在"脑子里要同时装两个东西"：
+                变量里存的值，和这个值在内存里的地址。写 <code>*p</code> 的时候要想清楚现在操作的是哪一个。
+              </p>
+              <p>
+                后来我养成了一个习惯：画图。把变量、地址、箭头画在纸上，比盯着代码看有效得多。
+              </p>
+            </div>
+          </article>
+
+          <article class="note-item">
+            <p class="note-date">2026-10-12</p>
+            <div class="note-body">
+              <h3>为什么我坚持用命令行</h3>
+              <p>
+                图形界面点几下就能完成的事，敲命令要记一堆参数，看起来很不划算。
+                但命令可以写进脚本、可以复制给别人、可以记在笔记里，下次原样再跑一遍。
+                这种"可重复"的感觉，是我喜欢命令行的主要原因。
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 08 关于本站 ==================== -->
+    <section id="site" class="section band">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">08 / 本站</p>
+          <h2>关于本站</h2>
+          <p class="lead">这个站点本身也是个项目，顺便记录一下它是怎么搭的。</p>
+        </div>
+
+        <div class="specs">
+          <div class="spec">
+            <p class="spec-label">纯静态</p>
+            <p class="spec-text">只有 HTML 和 CSS，没有数据库、没有后端程序，服务器要做的只是把文件原样发给浏览器。</p>
+          </div>
+          <div class="spec">
+            <p class="spec-label">手写，不用框架</p>
+            <p class="spec-text">没有引入任何 CSS 框架和 JavaScript 库，打开开发者工具看到的就是全部代码。</p>
+          </div>
+          <div class="spec">
+            <p class="spec-label">零第三方请求</p>
+            <p class="spec-text">不加载外部字体、图标库和统计脚本。除了页面本身，浏览器不会向其他服务器发请求。</p>
+          </div>
+          <div class="spec">
+            <p class="spec-label">服务器</p>
+            <p class="spec-text">腾讯云轻量应用服务器，2 核 2G，Ubuntu 22.04 LTS，通过公网 IP 访问。</p>
+          </div>
+          <div class="spec">
+            <p class="spec-label">Web 服务器</p>
+            <p class="spec-text">Nginx 监听 80 端口，一个 server 配置块指向 /var/www/mysite，日志按站点单独记录。</p>
+          </div>
+          <div class="spec">
+            <p class="spec-label">版本管理</p>
+            <p class="spec-text">本地 git 仓库，每次改动都提交；之后会推到 Gitee 备份，再考虑自动部署。</p>
+          </div>
+        </div>
+
+        <p class="callout">
+          如果你也在学这些东西，欢迎来邮件交流。踩过的坑我都记得，说不定能帮你省一点时间。
+        </p>
+      </div>
+    </section>
+
+    <!-- ==================== 09 联系 ==================== -->
+    <section id="contact" class="section contact-band">
+      <div class="wrap contact-grid">
+        <div class="contact-text">
+          <p class="kicker light">09 / 联系</p>
+          <h2>想聊聊，或者只是路过？</h2>
+          <p class="contact-note">邮件最可靠，我一般两天内回。也可以在下面这些地方找到我。</p>
+        </div>
+        <div class="contact-actions">
+          <a class="mail" href="mailto:zhangsan@example.com">zhangsan@example.com</a>
+          <ul class="contact-links">
+            <li><a href="https://gitee.com/zhangsan" target="_blank" rel="noopener">Gitee</a></li>
+            <li><a href="https://github.com/zhangsan" target="_blank" rel="noopener">GitHub</a></li>
+            <li><a href="#about">【四川传媒学院 · 计算机科学与技术】</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p>© 2026 【向彦玲】 · 本站由 Nginx 提供静态服务，部署在腾讯云轻量应用服务器</p>
+      <p class="footer-meta">最后更新：2026 年 11 月 · 用 HTML 和 CSS 手写</p>
+      <!-- 以后备案通过后，在这里加一行备案号，例如：
+           <p class="footer-meta">粤ICP备XXXXXXXX号</p> -->
+    </div>
+  </footer>
+</body>
+</html>
