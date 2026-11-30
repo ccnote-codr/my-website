@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>关于本站 | 向彦玲</title>
+  <meta name="description" content="关于本站：技术实现与部署方式。">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%92%BB%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+  <nav class="nav">
+    <div class="wrap nav-inner">
+      <a class="nav-name" href="index.html">向彦玲</a>
+      <div class="nav-links">
+        <a href="about.html">关于</a>
+        <a href="projects.html">项目</a>
+        <a href="skills.html">在学</a>
+        <a href="courses.html">课程</a>
+        <a href="timeline.html">轨迹</a>
+        <a href="reading.html">书单</a>
+        <a href="notes.html">随笔</a>
+        <a href="contact.html">联系</a>
+      </div>
+      <a class="nav-mail" href="mailto:2467115816@qq.com">写邮件</a>
+    </div>
+  </nav>
+
+  <main class="page">
+<section class="section band">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">08 / 本站</p>
+          <h2>关于本站</h2>
+          <p class="lead">这个站点本身也是个项目，顺便记录一下它是怎么搭的。</p>
+        </div>
+
+        <div class="specs">
+          <div class="spec">
+            <p class="spec-label">纯静态</p>
+            <p class="spec-text">只有 HTML 和 CSS，没有数据库、没有后端程序，服务器要做的只是把文件原样发给浏览器。</p>
+          </div>
+          <div class="spec">
+            <p class="spec-label">手写，不用框架</p>
+            <p class="spec-text">没有引入任何 CSS 框架和 JavaScript 库，页面是照着教程和文档一点点改出来的，打开开发者工具看到的就是全部代码。</p>
+          </div>
+          <div class="spec">
+            <p class="spec-label">零第三方请求</p>
+            <p class="spec-text">不加载外部字体、图标库和统计脚本。除了页面本身，浏览器不会向其他服务器发请求。</p>
+          </div>
+          <div class="spec">
+            <p class="spec-label">服务器</p>
+            <p class="spec-text">计划用腾讯云轻量应用服务器（2 核 2G，Ubuntu 22.04 LTS），通过公网 IP 访问。</p>
+          </div>
+          <div class="spec">
+            <p class="spec-label">Web 服务器</p>
+            <p class="spec-text">计划用 Nginx 监听 80 端口，一个 server 配置块指向 /var/www/mysite，日志按站点单独记录。</p>
+          </div>
+          <div class="spec">
+            <p class="spec-label">版本管理</p>
+            <p class="spec-text">本地 git 仓库，每次改动都提交；之后会推到 Gitee 备份，再考虑自动部署。</p>
+          </div>
+        </div>
+
+        <p class="callout">
+          我也还在摸索这些东西，遇到同样问题的可以来邮件，一起看看。
+        </p>
+      </div></section>
+    <footer class="footer">
+      <p>© 2026 向彦玲 · 本站用 HTML 和 CSS 手写，计划部署在腾讯云轻量应用服务器</p>
+      <p class="footer-meta">最后更新：2026 年 11 月 · 用 HTML 和 CSS 手写</p>
+    </footer>
+  </main>
+</body>
+</html>
