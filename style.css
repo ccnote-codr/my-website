@@ -103,43 +103,29 @@ h3 {
   padding-right: 32px;
 }
 
+/* 区块容器：每块是一张独立面板，面板之间露出渐变底 */
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+  padding: 30px 24px 96px;
+}
+
 .section {
   position: relative;
-  padding: 100px 0;
-  /* 顶部导航是吸顶的，跳转时要留出它的高度 */
+  width: 100%;
+  max-width: 1180px;
+  padding: 76px 60px;
+  border: 1px solid transparent;
+  border-radius: 30px;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.78), rgba(255, 255, 255, 0.6)) padding-box,
+    linear-gradient(135deg, rgba(37, 99, 235, 0.8), rgba(124, 58, 237, 0.8)) border-box;
+  backdrop-filter: blur(16px) saturate(140%);
+  -webkit-backdrop-filter: blur(16px) saturate(140%);
+  box-shadow: 0 36px 80px -60px rgba(76, 29, 149, 0.55);
   scroll-margin-top: 76px;
-}
-
-/* 区块之间的渐变分隔线：比纯色线更明显，又不抢内容 */
-main .section + .section::before {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: 50%;
-  transform: translateX(-50%);
-  width: min(976px, calc(100% - 64px));
-  height: 1px;
-  background: linear-gradient(
-    90deg,
-    rgba(124, 58, 237, 0) 0%,
-    rgba(124, 58, 237, 0.3) 28%,
-    rgba(37, 99, 235, 0.3) 72%,
-    rgba(37, 99, 235, 0) 100%
-  );
-}
-
-.contact-band::before {
-  display: none;
-}
-
-/* 浅色分区：半透明白玻璃，和渐变底形成明显的层次 */
-.band {
-  background: rgba(255, 255, 255, 0.58);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-  box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.9),
-    inset 0 -1px 0 rgba(255, 255, 255, 0.65);
 }
 
 .section-head {
@@ -286,7 +272,6 @@ main .section + .section::before {
     radial-gradient(620px 320px at 4% -12%, rgba(255, 255, 255, 0.55), transparent 70%),
     radial-gradient(420px 220px at 62% 84%, rgba(255, 255, 255, 0.4), transparent 72%),
     linear-gradient(135deg, #d6e4ff 0%, #e8dcff 52%, #d9ccff 100%);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.7);
 }
 
 .hero-grid {
@@ -1032,8 +1017,11 @@ main .section + .section::before {
 /* ---------- 13. 联系 ---------- */
 
 .contact-band {
-  padding: 104px 0;
-  background: linear-gradient(135deg, #1e1b4b 0%, #312e81 48%, #4c1d95 100%);
+  padding: 84px 60px;
+  background:
+    linear-gradient(135deg, #1e1b4b 0%, #312e81 48%, #4c1d95 100%) padding-box,
+    linear-gradient(135deg, rgba(255, 255, 255, 0.55), rgba(196, 181, 253, 0.6)) border-box;
+  box-shadow: 0 40px 90px -60px rgba(30, 27, 75, 0.75);
 }
 
 .contact-text,
@@ -1166,8 +1154,14 @@ main .section + .section::before {
 }
 
 @media (max-width: 860px) {
+  main {
+    gap: 24px;
+    padding: 24px 18px 80px;
+  }
+
   .section {
-    padding: 72px 0;
+    padding: 56px 32px;
+    border-radius: 26px;
   }
 
   .section-head {
@@ -1195,8 +1189,8 @@ main .section + .section::before {
 
 @media (max-width: 760px) {
   .wrap {
-    padding-left: 22px;
-    padding-right: 22px;
+    padding-left: 16px;
+    padding-right: 16px;
   }
 
   .nav-inner {
@@ -1208,8 +1202,14 @@ main .section + .section::before {
     display: none;
   }
 
+  main {
+    gap: 18px;
+    padding: 16px 14px 64px;
+  }
+
   .section {
-    padding: 60px 0;
+    padding: 40px 18px;
+    border-radius: 24px;
   }
 
   /* 时间线改成左侧单轨 */
@@ -1246,7 +1246,7 @@ main .section + .section::before {
   }
 
   .contact-band {
-    padding: 76px 0;
+    padding: 48px 22px;
   }
 
   .mail {
