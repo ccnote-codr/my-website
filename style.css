@@ -46,10 +46,13 @@
 
 html {
   scroll-behavior: smooth;
+  height: 100%;
 }
 
 body {
   margin: 0;
+  height: 100%;
+  overflow: hidden;
   background:
     radial-gradient(900px 520px at 12% -4%, rgba(147, 197, 253, 0.62), transparent 66%),
     radial-gradient(820px 520px at 88% 2%, rgba(196, 181, 253, 0.62), transparent 66%),
@@ -179,8 +182,10 @@ main {
 /* ---------- 3. 导航 ---------- */
 
 .nav {
-  position: sticky;
+  position: fixed;
   top: 0;
+  left: 0;
+  right: 0;
   z-index: 50;
   background: rgba(255, 255, 255, 0.55);
   backdrop-filter: saturate(180%) blur(16px);
@@ -392,18 +397,36 @@ main {
 }
 
 .avatar {
+  position: relative;
   display: grid;
   place-items: center;
-  width: 64px;
-  height: 64px;
-  margin-bottom: 18px;
+  width: 132px;
+  height: 132px;
+  margin-bottom: 26px;
+  border: 6px solid rgba(255, 255, 255, 0.92);
   border-radius: 50%;
   background: var(--grad);
-  box-shadow: 0 12px 26px -14px rgba(124, 58, 237, 0.75);
+  box-shadow: 0 24px 48px -24px rgba(124, 58, 237, 0.8);
   color: #fff;
-  font-size: 25px;
+  font-size: 52px;
   font-weight: 600;
   letter-spacing: 0.02em;
+}
+
+/* 头像右下角的小表情徽标 */
+.avatar::after {
+  content: "😊";
+  position: absolute;
+  right: -8px;
+  bottom: -8px;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #fff;
+  font-size: 22px;
+  box-shadow: 0 8px 20px -8px rgba(23, 21, 52, 0.4);
 }
 
 .hero-name {
@@ -1269,5 +1292,188 @@ main {
 
   .featured-body {
     padding: 24px;
+  }
+}
+
+/* ============================================================
+   横向翻页（deck）：一屏一个板块
+   ============================================================ */
+
+.deck {
+  display: flex;
+  height: 100vh;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+}
+
+.deck::-webkit-scrollbar {
+  display: none;
+}
+
+.slide {
+  position: relative;
+  flex: 0 0 100vw;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  padding: 84px 24px 96px;
+  overflow-x: hidden;
+  overflow-y: auto;
+  scroll-snap-align: start;
+}
+
+.slide > * {
+  margin: auto;
+  width: 100%;
+  max-width: 1180px;
+}
+
+/* 首屏：铺满一屏 */
+.slide-hero {
+  padding: 0;
+}
+
+.slide-hero > * {
+  max-width: none;
+  margin: 0;
+}
+
+.slide-hero .hero {
+  display: flex;
+  align-items: safe center;
+  width: 100%;
+  min-height: 100vh;
+}
+
+.slide-hero .hero-grid {
+  width: 100%;
+  padding-top: 84px;
+  padding-bottom: 48px;
+}
+
+/* 联系页：深色面板 + 页脚 */
+.slide-contact {
+  flex-direction: column;
+  justify-content: center;
+  gap: 16px;
+}
+
+.slide-contact > * {
+  margin: 0;
+}
+
+.slide-contact .footer {
+  padding: 0;
+  border-top: 0;
+}
+
+/* 底部翻页控件 */
+.deck-ui {
+  position: fixed;
+  left: 50%;
+  bottom: 20px;
+  z-index: 60;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 8px 12px;
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.55);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-shadow: 0 18px 40px -30px rgba(76, 29, 149, 0.6);
+  transform: translateX(-50%);
+}
+
+.deck-btn {
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.75);
+  color: var(--ink);
+  font-size: 16px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.deck-btn:hover {
+  background: #fff;
+}
+
+.deck-dots {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.deck-dot {
+  width: 8px;
+  height: 8px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(79, 70, 229, 0.28);
+  cursor: pointer;
+  transition: width 0.2s ease, background 0.2s ease;
+}
+
+.deck-dot.is-active {
+  width: 22px;
+  border-radius: 4px;
+  background: var(--grad);
+}
+
+.nav-links a.is-active {
+  color: var(--accent);
+}
+
+.nav-links a.is-active::after {
+  transform: scaleX(1);
+}
+
+@media (max-width: 760px) {
+  .slide {
+    padding: 76px 14px 96px;
+  }
+
+  .slide-hero .hero-grid {
+    padding-top: 76px;
+    padding-bottom: 100px;
+  }
+
+  .deck-ui {
+    left: auto;
+    right: 14px;
+    bottom: 14px;
+    transform: none;
+    gap: 8px;
+    padding: 6px;
+  }
+
+  .deck-btn {
+    width: 32px;
+    height: 32px;
+  }
+
+  .deck-dots {
+    display: none;
+  }
+}
+
+/* 移动端地址栏伸缩时用动态视口高度 */
+@supports (height: 100dvh) {
+  .deck,
+  .slide {
+    height: 100dvh;
+  }
+
+  .slide-hero .hero {
+    min-height: 100dvh;
   }
 }

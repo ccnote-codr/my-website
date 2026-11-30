@@ -19,7 +19,7 @@
 
   <nav class="nav">
     <div class="wrap nav-inner">
-      <a class="nav-name" href="#top">向彦玲</a>
+      <a class="nav-name" href="#home">向彦玲</a>
       <div class="nav-links">
         <a href="#about">关于</a>
         <a href="#projects">项目</a>
@@ -35,7 +35,11 @@
   </nav>
 
   <!-- ==================== 首屏 ==================== -->
-  <header class="hero">
+  
+
+  <div class="deck" id="deck">
+    <div class="slide slide-hero" id="home">
+      <header class="hero">
     <div class="wrap hero-grid">
       <div class="hero-text">
         <p class="eyebrow">你好，我是</p>
@@ -78,10 +82,10 @@
       </aside>
     </div>
   </header>
-
-  <main>
+    </div>
     <!-- ==================== 01 关于 ==================== -->
-    <section id="about" class="section">
+    <div class="slide" id="about">
+      <section class="section">
       <div class="wrap">
         <div class="section-head">
           <p class="kicker">01 / 关于</p>
@@ -119,11 +123,12 @@
             </dl>
           </aside>
         </div>
-      </div>
-    </section>
+      </div></section>
+    </div>
 
     <!-- ==================== 02 项目 ==================== -->
-    <section id="projects" class="section band">
+    <div class="slide" id="projects">
+      <section class="section band">
       <div class="wrap">
         <div class="section-head">
           <p class="kicker">02 / 项目</p>
@@ -196,11 +201,12 @@
             <p class="meta">VR · 场景设计 · 沉浸式体验</p>
           </article>
         </div>
-      </div>
-    </section>
+      </div></section>
+    </div>
 
     <!-- ==================== 03 技能 ==================== -->
-    <section id="skills" class="section">
+    <div class="slide" id="skills">
+      <section class="section">
       <div class="wrap">
         <div class="section-head">
           <p class="kicker">03 / 技能</p>
@@ -249,11 +255,12 @@
             </ul>
           </article>
         </div>
-      </div>
-    </section>
+      </div></section>
+    </div>
 
     <!-- ==================== 04 课程 ==================== -->
-    <section id="courses" class="section band">
+    <div class="slide" id="courses">
+      <section class="section band">
       <div class="wrap">
         <div class="section-head">
           <p class="kicker">04 / 课程</p>
@@ -289,11 +296,12 @@
             </li>
           </ul>
         </div>
-      </div>
-    </section>
+      </div></section>
+    </div>
 
     <!-- ==================== 05 轨迹 ==================== -->
-    <section id="timeline" class="section">
+    <div class="slide" id="timeline">
+      <section class="section">
       <div class="wrap">
         <div class="section-head">
           <p class="kicker">05 / 轨迹</p>
@@ -339,11 +347,12 @@
             </div>
           </li>
         </ol>
-      </div>
-    </section>
+      </div></section>
+    </div>
 
     <!-- ==================== 06 书单 ==================== -->
-    <section id="reading" class="section band">
+    <div class="slide" id="reading">
+      <section class="section band">
       <div class="wrap">
         <div class="section-head">
           <p class="kicker">06 / 书单</p>
@@ -369,11 +378,12 @@
             <p>买服务器、配防火墙、查备案规则都靠它。官方文档比教程准确。</p>
           </article>
         </div>
-      </div>
-    </section>
+      </div></section>
+    </div>
 
     <!-- ==================== 07 随笔 ==================== -->
-    <section id="notes" class="section">
+    <div class="slide" id="notes">
+      <section class="section">
       <div class="wrap">
         <div class="section-head">
           <p class="kicker">07 / 随笔</p>
@@ -424,11 +434,12 @@
             </div>
           </article>
         </div>
-      </div>
-    </section>
+      </div></section>
+    </div>
 
     <!-- ==================== 08 关于本站 ==================== -->
-    <section id="site" class="section band">
+    <div class="slide" id="site">
+      <section class="section band">
       <div class="wrap">
         <div class="section-head">
           <p class="kicker">08 / 本站</p>
@@ -439,7 +450,7 @@
         <div class="specs">
           <div class="spec">
             <p class="spec-label">纯静态</p>
-            <p class="spec-text">只有 HTML 和 CSS，没有数据库、没有后端程序，服务器要做的只是把文件原样发给浏览器。</p>
+            <p class="spec-text">HTML、CSS 加一小段原生脚本（只负责横向翻页），没有数据库、没有后端程序，服务器要做的只是把文件原样发给浏览器。</p>
           </div>
           <div class="spec">
             <p class="spec-label">手写，不用框架</p>
@@ -466,11 +477,12 @@
         <p class="callout">
           我也还在摸索这些东西，遇到同样问题的可以来邮件，一起看看。
         </p>
-      </div>
-    </section>
+      </div></section>
+    </div>
 
     <!-- ==================== 09 联系 ==================== -->
-    <section id="contact" class="section contact-band">
+    <div class="slide slide-contact" id="contact">
+      <section class="section contact-band">
       <div class="wrap contact-grid">
         <div class="contact-text">
           <p class="kicker light">09 / 联系</p>
@@ -483,11 +495,8 @@
             <li><a href="#about">四川传媒学院 · 计算机科学与技术</a></li>
           </ul>
         </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
+      </div></section>
+      <footer class="footer">
     <div class="wrap">
       <p>© 2026 向彦玲 · 本站用 HTML 和 CSS 手写，计划部署在腾讯云轻量应用服务器</p>
       <p class="footer-meta">最后更新：2026 年 11 月 · 用 HTML 和 CSS 手写</p>
@@ -495,5 +504,92 @@
            <p class="footer-meta">粤ICP备XXXXXXXX号</p> -->
     </div>
   </footer>
+    </div>
+  </div>
+
+  <div class="deck-ui">
+    <button class="deck-btn" type="button" data-dir="-1" aria-label="上一屏">←</button>
+    <div class="deck-dots"></div>
+    <button class="deck-btn" type="button" data-dir="1" aria-label="下一屏">→</button>
+  </div>
+
+  
+
+  <script>
+    (function () {
+      var deck = document.getElementById('deck');
+      var slides = [].slice.call(deck.querySelectorAll('.slide'));
+      var links = [].slice.call(document.querySelectorAll('.nav-links a'));
+      var dotsBox = document.querySelector('.deck-dots');
+      var current = 0;
+      var locked = false;
+
+      slides.forEach(function (slide, i) {
+        var dot = document.createElement('button');
+        dot.className = 'deck-dot';
+        dot.type = 'button';
+        dot.setAttribute('aria-label', '第 ' + (i + 1) + ' 屏');
+        dot.addEventListener('click', function () { go(i); });
+        dotsBox.appendChild(dot);
+      });
+      var dots = [].slice.call(dotsBox.children);
+
+      function sync(i) {
+        current = i;
+        dots.forEach(function (d, k) { d.classList.toggle('is-active', k === i); });
+        links.forEach(function (a) {
+          a.classList.toggle('is-active', a.getAttribute('href') === '#' + slides[i].id);
+        });
+      }
+
+      function go(i) {
+        i = Math.max(0, Math.min(slides.length - 1, i));
+        slides[i].scrollIntoView({ behavior: 'smooth', inline: 'start', block: 'nearest' });
+        sync(i);
+      }
+
+      var timer;
+      deck.addEventListener('scroll', function () {
+        clearTimeout(timer);
+        timer = setTimeout(function () {
+          sync(Math.round(deck.scrollLeft / deck.clientWidth));
+        }, 90);
+      });
+
+      deck.addEventListener('wheel', function (e) {
+        var dy = e.deltaY, dx = e.deltaX;
+        if (Math.abs(dy) < Math.abs(dx)) return;
+        var slide = slides[current];
+        var canScroll = slide.scrollHeight > slide.clientHeight + 4;
+        var atTop = slide.scrollTop <= 2;
+        var atEnd = slide.scrollTop + slide.clientHeight >= slide.scrollHeight - 2;
+        if (canScroll && ((dy > 0 && !atEnd) || (dy < 0 && !atTop))) return;
+        e.preventDefault();
+        if (locked) return;
+        locked = true;
+        go(current + (dy > 0 ? 1 : -1));
+        setTimeout(function () { locked = false; }, 700);
+      }, { passive: false });
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'ArrowRight' || e.key === 'PageDown') { e.preventDefault(); go(current + 1); }
+        if (e.key === 'ArrowLeft' || e.key === 'PageUp') { e.preventDefault(); go(current - 1); }
+      });
+
+      [].slice.call(document.querySelectorAll('.deck-btn')).forEach(function (btn) {
+        btn.addEventListener('click', function () { go(current + Number(btn.dataset.dir)); });
+      });
+
+      links.forEach(function (a) {
+        a.addEventListener('click', function (e) {
+          var id = a.getAttribute('href').slice(1);
+          var i = slides.map(function (s) { return s.id; }).indexOf(id);
+          if (i >= 0) { e.preventDefault(); go(i); }
+        });
+      });
+
+      sync(0);
+    })();
+  </script>
 </body>
 </html>
