@@ -19,8 +19,18 @@
 
 ```text
 .
-├── index.html                  # 页面结构和全部文字内容
+├── index.html                  # 首屏
+├── about.html                  # 关于我
+├── projects.html               # 项目
+├── skills.html                 # 我在学什么
+├── courses.html                # 这学期在上的课
+├── timeline.html               # 学习轨迹
+├── reading.html                # 书与资源
+├── certificates.html           # 证书与成就
+├── site.html                   # 关于本站
+├── contact.html                # 联系
 ├── style.css                   # 样式：配色、布局、响应式
+├── images/                     # 证书图片
 ├── deploy/
 │   ├── nginx-mysite.conf       # 服务器上的 Nginx 站点配置
 │   └── post-receive            # git 自动部署钩子（可选）
@@ -39,7 +49,7 @@
 
 ```bash
 # 1. 上传页面文件
-scp index.html style.css ubuntu@服务器公网IP:/var/www/mysite/
+scp -r *.html style.css images ubuntu@服务器公网IP:/var/www/mysite/
 
 # 2. 首次部署：上传并启用 Nginx 站点配置
 scp deploy/nginx-mysite.conf ubuntu@服务器公网IP:/tmp/
@@ -56,7 +66,7 @@ sudo nginx -t && sudo systemctl reload nginx
 
 ## 修改内容
 
-页面里的个人信息集中在 `index.html`，搜索对应文字即可修改：
+个人信息分散在 10 个页面里，用编辑器的「在文件中查找」全局搜索即可修改：
 
 - `向彦玲`：姓名（导航、首屏、页脚、页面标题）
 - `四川传媒学院`：学校

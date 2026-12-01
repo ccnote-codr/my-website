@@ -1354,3 +1354,116 @@ main {
     padding-bottom: 40px;
   }
 }
+
+/* ============================================================
+   证书与成就
+   ============================================================ */
+
+.certs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.cert-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--glass-border);
+  border-radius: 18px;
+  background: var(--glass);
+  backdrop-filter: blur(14px) saturate(150%);
+  -webkit-backdrop-filter: blur(14px) saturate(150%);
+  box-shadow: var(--glass-shadow);
+}
+
+.cert-media {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 250px;
+  padding: 16px;
+  background: rgba(255, 255, 255, 0.55);
+  border-bottom: 1px solid var(--line);
+}
+
+.cert-media img {
+  max-width: 100%;
+  max-height: 100%;
+  border-radius: 6px;
+  box-shadow: 0 12px 28px -18px rgba(23, 21, 52, 0.55);
+}
+
+.cert-media--empty {
+  border-bottom: 1px dashed var(--line);
+  color: var(--muted);
+  font-size: 13px;
+  letter-spacing: 0.08em;
+}
+
+.cert-body {
+  padding: 18px 20px 20px;
+}
+
+.cert-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.cert-head h3 {
+  margin: 0;
+  font-size: 17px;
+}
+
+.cert-badge {
+  flex: none;
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: var(--grad-soft);
+  font-size: 11px;
+  color: #5b21b6;
+  white-space: nowrap;
+}
+
+.cert-badge--pending {
+  background: rgba(255, 255, 255, 0.7);
+  border: 1px dashed var(--line);
+  color: var(--muted);
+}
+
+.cert-meta {
+  margin: 8px 0 6px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.cert-note {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.75;
+  color: var(--text-soft);
+}
+
+.cert-card--pending {
+  border-style: dashed;
+}
+
+.cert-card--wide {
+  grid-column: 1 / -1;
+}
+
+@media (max-width: 700px) {
+  .certs {
+    grid-template-columns: 1fr;
+  }
+
+  .cert-media {
+    height: 220px;
+  }
+
+  .cert-card--wide {
+    grid-column: auto;
+  }
+}

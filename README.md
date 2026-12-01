@@ -26,10 +26,11 @@
 ├── courses.html                # 这学期在上的课
 ├── timeline.html               # 学习轨迹
 ├── reading.html                # 书与资源
-├── notes.html                  # 随笔
+├── certificates.html           # 证书与成就
 ├── site.html                   # 关于本站
 ├── contact.html                # 联系
 ├── style.css                   # 样式：配色、布局、响应式
+├── images/                     # 证书图片
 ├── deploy/
 │   ├── nginx-mysite.conf       # 服务器上的 Nginx 站点配置
 │   └── post-receive            # git 自动部署钩子（可选）
@@ -48,7 +49,7 @@
 
 ```bash
 # 1. 上传页面文件
-scp *.html style.css ubuntu@服务器公网IP:/var/www/mysite/
+scp -r *.html style.css images ubuntu@服务器公网IP:/var/www/mysite/
 
 # 2. 首次部署：上传并启用 Nginx 站点配置
 scp deploy/nginx-mysite.conf ubuntu@服务器公网IP:/tmp/
