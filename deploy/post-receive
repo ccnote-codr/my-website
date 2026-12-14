@@ -1,13 +1,36 @@
 #!/bin/sh
-# 这是服务器上裸仓库的 post-receive 钩子。
-# 作用：每次本地 git push 之后，自动把最新代码 checkout 到网站目录。
+# 服务器上裸仓库的 post-receive 钩子：每次 git push 后，只把站点文件同步到网站目录。
 #
-# 安装方式：
+# 安装（本地执行）：
 #   scp deploy/post-receive ubuntu@你的公网IP:/tmp/
-#   ssh ubuntu@你的公网IP
+# 安装（服务器执行）：
 #   install -m 755 /tmp/post-receive ~/repo/mysite.git/hooks/post-receive
+#
+# 本地推送：
+#   git push deploy 当前分支:main      # 第一次（分支名不同也能推到 main）
+#   git push deploy main               # 之后
+#
+# 为什么要"先检出到临时目录再拷贝"：
+# 直接 checkout 到 /var/www/mysite 会把 docs/、作业包/、README.md 一起公开，
+# 别人访问 http://你的IP/docs/部署手册.md 就能下载作业文档。
+# 这里只拷贝 *.html、style.css 和 images/，其余文件不上线。
 
 set -e
 
-# GIT_WORK_TREE 指定"把文件放到哪里"，必须和 Nginx 配置里的 root 一致
-GIT_WORK_TREE=/var/www/mysite git checkout -f main
+BUILD=/tmp/mysite-build
+WWW=/var/www/mysite
+
+# 1. 把 main 分支最新内容检出到临时目录
+rm -rf "$BUILD"
+GIT_WORK_TREE="$BUILD" git checkout -f main
+
+# 2. 只拷贝需要公开的文件到网站目录
+mkdir -p "$WWW"
+cd "$BUILD"
+for f in *.html style.css; do
+    [ -e "$f" ] && cp -f "$f" "$WWW/"
+done
+rm -rf "$WWW/images"
+[ -d images ] && cp -r images "$WWW/images"
+
+echo "post-receive: 已发布到 $WWW"

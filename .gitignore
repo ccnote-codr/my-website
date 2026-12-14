@@ -11,3 +11,8 @@ desktop.ini
 *.log
 *.tmp
 node_modules/
+
+# 不参与上线的目录（作业材料、部署文档、旧版本站点）
+docs/
+作业包/
+my-website/
